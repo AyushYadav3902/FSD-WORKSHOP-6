@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/AyushYadav3902/FSD-WORKSHOP-6#readme",
   "dependencies": {
-    "express": "^5.2.1"
-  },
-  "devDependencies": {}
+    "express": "^5.2.1",
+    "react-router-dom": "^7.18.4"
+  }
 }

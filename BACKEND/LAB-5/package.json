@@ -2,24 +2,24 @@
   "name": "fsd-workshop-6",
   "version": "1.0.0",
   "description": "",
-  "main": "Project2.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "keywords": [],
+  "homepage": "https://github.com/AyushYadav3902/FSD-WORKSHOP-6#readme",
+  "bugs": {
+    "url": "https://github.com/AyushYadav3902/FSD-WORKSHOP-6/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AyushYadav3902/FSD-WORKSHOP-6.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
+  "author": "",
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/AyushYadav3902/FSD-WORKSHOP-6/issues"
+  "main": "Project2.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "homepage": "https://github.com/AyushYadav3902/FSD-WORKSHOP-6#readme",
   "dependencies": {
+    "cors": "^2.8.6",
     "express": "^5.2.1"
-  },
-  "devDependencies": {}
+  }
 }
